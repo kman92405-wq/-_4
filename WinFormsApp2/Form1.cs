@@ -1,6 +1,6 @@
 namespace WinFormsApp2 // Сорокин Владимир Андреевич
 {
-    public partial class Form1 : Form
+    public partial class Form1 : Form // класс
     {
         public Form1()
         {
@@ -44,7 +44,7 @@ namespace WinFormsApp2 // Сорокин Владимир Андреевич
 
         private void label4_Click(object sender, EventArgs e)
         {
-
+                       
         }
     }
 }
